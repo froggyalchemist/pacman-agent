@@ -1,9 +1,12 @@
 {
-  "bias": -0.3126666544375703,
-  "successor_score": 1.062080252720187,
-  "ghosts_1_step_away": -7.836875030019547,
-  "distance_to_ghost": 2.0481601166264283,
-  "distance_to_scared_ghost": -1.0053693675914028,
-  "distance_to_food": -2.184896765294425,
-  "is_home": 4.889405629919739
+  "train_steps": 57549,
+  "weights": {
+    "bias": -10.040993878814326,
+    "successor_score": 0.9905687960567717,
+    "ghosts_1_step_away": 1.0041502482589706,
+    "distance_to_ghost": 12.117363712619388,
+    "distance_to_scared_ghost": -6.251044409926608,
+    "distance_to_food": -1.4250398424468955,
+    "is_home": 5.820552194207365
+  }
 }

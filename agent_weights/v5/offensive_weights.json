@@ -1,0 +1,12 @@
+{
+  "train_steps": 13275,
+  "weights": {
+    "bias": -2.400069155618125,
+    "successor_score": 0.9720028769773585,
+    "ghosts_1_step_away": -6.870529156064154,
+    "distance_to_ghost": 5.451333387454243,
+    "distance_to_scared_ghost": -2.2862018772499475,
+    "distance_to_food": -2.940633371474571,
+    "is_home": 5.996018892839703
+  }
+}

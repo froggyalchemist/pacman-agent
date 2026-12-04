@@ -6,9 +6,9 @@
 
 **Instructor:** _Anders Jonsson_
 
-**Team name:** _[replace this with team name in plan text]_
+**Team name:** MaJo
 
 **Team members:**
 
 * u212910 - Marina Velasco Barriuso - marina.velasco02@estudiant.upf.edu - @froggyalchemist
-* Student 2's Student number - Full Name - Student email - Student Github id
+* u199886 - Joel Langa - joel.langa01@estudiant.upf.edu - @joella1
